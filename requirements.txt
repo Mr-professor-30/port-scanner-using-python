@@ -1,0 +1,14 @@
+# Port Scanner - Requirements
+
+# No external dependencies required!
+# This project uses only Python Standard Library:
+# - socket: Network communication
+# - threading: Multi-threaded scanning
+# - argparse: Command-line interface
+# - logging: Results logging
+# - queue: Thread-safe queue
+# - datetime: Timestamp generation
+# - typing: Type hints
+
+# Python Version
+# Python 3.7 or higher
